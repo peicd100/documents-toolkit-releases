@@ -2,16 +2,16 @@
 
 PEICD100 開發的 Windows 11 x64 文書、PDF、圖片與影音工具。
 
-## v1.10.1 正式版下載與安裝
+## v1.10.2 正式版下載與安裝
 
-**v1.10.1 調整全域擷取快捷鍵與選取視窗的啟動流程，並在本機日誌記錄擷取階段，方便追查閃退。可透過 App 內「檢查更新」升級。**
-到 [最新正式版](https://github.com/peicd100/documents-toolkit-releases/releases/latest) 或 [v1.10.1](https://github.com/peicd100/documents-toolkit-releases/releases/tag/v1.10.1) 手動下載。
+**v1.10.2 改善「已儲存並複製」提示的顯示時機，並延長成功提示的預設停留時間。可透過 App 內「檢查更新」升級。**
+到 [最新正式版](https://github.com/peicd100/documents-toolkit-releases/releases/latest) 或 [v1.10.2](https://github.com/peicd100/documents-toolkit-releases/releases/tag/v1.10.2) 手動下載。
 
-- `DocumentsToolkit_Setup_v1.10.1.exe`：每使用者安裝版；會更新目前安裝。
-- `DocumentsToolkit_Windows11_x64_v1.10.1.zip`：完整解壓到另一個資料夾，啟動「文書處理工具.exe」，保留 `_internal` 資料夾。可攜版仍可能共用使用者偏好。
+- `DocumentsToolkit_Setup_v1.10.2.exe`：每使用者安裝版，會更新目前安裝。
+- `DocumentsToolkit_Windows11_x64_v1.10.2.zip`：完整解壓到另一個資料夾，啟動「文書處理工具.exe」，保留 `_internal` 資料夾。可攜版仍可能共用使用者偏好。
 - `SHA256SUMS.txt`：下載檔案的 SHA-256 校驗碼。
 
-截圖、長截圖及錄影共用成功／失敗提示秒數，成功綠勾預設 0.5 秒、失敗紅叉預設 3 秒，可設 0～10 秒（每次 0.1 秒），0 秒關閉該類畫面提示。沿用 v1.7.0 預設關閉的「單視窗遠端可見控制列（實驗）」與每列快捷鍵停用／啟用。
+截圖、長截圖及錄影共用成功／失敗提示秒數。成功綠勾預設 1.5 秒，失敗紅叉預設 3 秒，已儲存的秒數會保留。可設 0～10 秒（每次 0.1 秒），0 秒關閉該類提示。提示在第一次繪製後才倒數，無法繪製時改用系統通知。沿用 v1.7.0 預設關閉的「單視窗遠端可見控制列（實驗）」與每列快捷鍵停用／啟用。
 
 三頁各自的「包含滑鼠游標」預設開啟、分別記住，變更下次擷取生效。截圖保留預覽擷取當下的游標，長圖接合不帶游標、最後只在開始位置顯示一次；錄影每個編碼時間點取樣。游標在範圍外或系統隱藏時不顯示，不會硬移進選區。關閉僅控制系統游標，不能移除應用程式自行畫入內容的指示圖案。完成勾叉不納入成品。
 
