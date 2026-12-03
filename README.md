@@ -2,14 +2,16 @@
 
 PEICD100 開發的 Windows 11 x64 文書、PDF、圖片與影音工具。
 
-## v1.10.2 正式版下載與安裝
+## v1.11.0 正式版下載與安裝
 
-**v1.10.2 改善「已儲存並複製」提示的顯示時機，並延長成功提示的預設停留時間。可透過 App 內「檢查更新」升級。**
-到 [最新正式版](https://github.com/peicd100/documents-toolkit-releases/releases/latest) 或 [v1.10.2](https://github.com/peicd100/documents-toolkit-releases/releases/tag/v1.10.2) 手動下載。
+**v1.11.0 新增截圖診斷紀錄。可透過 App 內「檢查更新」升級。**
+到 [最新正式版](https://github.com/peicd100/documents-toolkit-releases/releases/latest) 或 [v1.11.0](https://github.com/peicd100/documents-toolkit-releases/releases/tag/v1.11.0) 手動下載。
 
-- `DocumentsToolkit_Setup_v1.10.2.exe`：每使用者安裝版，會更新目前安裝。
-- `DocumentsToolkit_Windows11_x64_v1.10.2.zip`：完整解壓到另一個資料夾，啟動「文書處理工具.exe」，保留 `_internal` 資料夾。可攜版仍可能共用使用者偏好。
+- `DocumentsToolkit_Setup_v1.11.0.exe`：每使用者安裝版，會更新目前安裝。
+- `DocumentsToolkit_Windows11_x64_v1.11.0.zip`：完整解壓到另一個資料夾，啟動「文書處理工具.exe」，保留 `_internal` 資料夾。可攜版仍可能共用使用者偏好。
 - `SHA256SUMS.txt`：下載檔案的 SHA-256 校驗碼。
+
+截圖或長截圖遇到問題時，可右鍵點選系統匣圖示，選「開啟診斷紀錄資料夾」，再查看 `startup.log`。紀錄會區分 PNG 存檔和剪貼簿的結果，也會寫下重試是否成功。
 
 截圖、長截圖及錄影共用成功／失敗提示秒數。成功綠勾預設 1.5 秒，失敗紅叉預設 3 秒，已儲存的秒數會保留。可設 0～10 秒（每次 0.1 秒），0 秒關閉該類提示。提示在第一次繪製後才倒數，無法繪製時改用系統通知。沿用 v1.7.0 預設關閉的「單視窗遠端可見控制列（實驗）」與每列快捷鍵停用／啟用。
 
