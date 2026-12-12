@@ -2,13 +2,13 @@
 
 PEICD100 開發的 Windows 11 x64 文書、PDF、圖片與影音工具。
 
-## v1.11.2 正式版下載與安裝
+## v1.11.3 正式版下載與安裝
 
-**v1.11.2 讓放大鏡避開擷取選區。選區外空間不足時會暫時隱藏，有空間時會自動顯示。可透過 App 內「檢查更新」升級。**
-到 [最新正式版](https://github.com/peicd100/documents-toolkit-releases/releases/latest) 或 [v1.11.2](https://github.com/peicd100/documents-toolkit-releases/releases/tag/v1.11.2) 手動下載。
+**v1.11.3 修正連按截圖快捷鍵。截圖進行期間只會保留一層選取畫面，完成或取消後可立即再次截圖。可透過 App 內「檢查更新」升級。**
+到 [最新正式版](https://github.com/peicd100/documents-toolkit-releases/releases/latest) 或 [v1.11.3](https://github.com/peicd100/documents-toolkit-releases/releases/tag/v1.11.3) 手動下載。
 
-- `DocumentsToolkit_Setup_v1.11.2.exe`：每使用者安裝版，會更新目前安裝。
-- `DocumentsToolkit_Windows11_x64_v1.11.2.zip`：完整解壓到另一個資料夾，啟動「文書處理工具.exe」，保留 `_internal` 資料夾。可攜版仍可能共用使用者偏好。
+- `DocumentsToolkit_Setup_v1.11.3.exe`：每使用者安裝版，會更新目前安裝。
+- `DocumentsToolkit_Windows11_x64_v1.11.3.zip`：完整解壓到另一個資料夾，啟動「文書處理工具.exe」，保留 `_internal` 資料夾。可攜版仍可能共用使用者偏好。
 - `SHA256SUMS.txt`：下載檔案的 SHA-256 校驗碼。
 
 截圖或長截圖遇到問題時，可右鍵點選系統匣圖示，選「開啟診斷紀錄資料夾」，再查看 `startup.log`。紀錄會區分 PNG 存檔和剪貼簿的結果，也會寫下重試是否成功。
