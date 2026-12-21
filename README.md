@@ -2,13 +2,13 @@
 
 PEICD100 開發的 Windows 11 x64 文書、PDF、圖片與影音工具。
 
-## v1.13.0 正式版下載與安裝
+## v1.13.1 正式版下載與安裝
 
-**v1.13.0 支援多個獨立工具視窗，每個影片或音檔也都有自己的播放器。可透過 App 內「檢查更新」升級。**
-到 [最新正式版](https://github.com/peicd100/documents-toolkit-releases/releases/latest) 或 [v1.13.0](https://github.com/peicd100/documents-toolkit-releases/releases/tag/v1.13.0) 手動下載。
+**v1.13.1 加入 tar.gz 關閉確認，等待確認時壓縮會繼續。可透過 App 內「檢查更新」升級。**
+到 [最新正式版](https://github.com/peicd100/documents-toolkit-releases/releases/latest) 或 [v1.13.1](https://github.com/peicd100/documents-toolkit-releases/releases/tag/v1.13.1) 手動下載。
 
-- `DocumentsToolkit_Setup_v1.13.0.exe`：每使用者安裝版，會更新目前安裝。
-- `DocumentsToolkit_Windows11_x64_v1.13.0.zip`：完整解壓到另一個資料夾，啟動「文書處理工具.exe」，保留 `_internal` 資料夾。可攜版仍可能共用使用者偏好。
+- `DocumentsToolkit_Setup_v1.13.1.exe`：每使用者安裝版，會更新目前安裝。
+- `DocumentsToolkit_Windows11_x64_v1.13.1.zip`：完整解壓到另一個資料夾，啟動「文書處理工具.exe」，保留 `_internal` 資料夾。可攜版仍可能共用使用者偏好。
 - `SHA256SUMS.txt`：下載檔案的 SHA-256 校驗碼。
 
 截圖或長截圖遇到問題時，可右鍵點選系統匣圖示，選「開啟診斷紀錄資料夾」，再查看 `startup.log`。紀錄會區分 PNG 存檔和剪貼簿的結果，也會寫下重試是否成功。
@@ -74,6 +74,8 @@ v1.3.2 改用同一產品內的兩個獨立原生套件，各自只註冊一個�
 更新後在背景檢查右鍵註冊，需要時提供非阻擋的「完成右鍵設定／稍後」，可從設定重開。設定流程不必重新安裝整包，會同時檢查兩個原生套件的版本及註冊。若只有部分設定成功，會保留已成功元件及有效程式連結，顯示錯誤並可重試修復，不自動降版或移除共享信任。首次憑證信任另行選擇並可能顯示 UAC；未同意時不變更信任，也不會擅自重新啟動 Explorer。
 
 ## 壓縮成 tar.gz
+
+在主工具或右鍵的獨立壓縮視窗按下關閉時，壓縮和驗證會繼續，確認視窗會顯示進度。按 Enter、Esc 或關閉確認視窗都會繼續壓縮。選「停止壓縮並關閉」才會停止，清理暫存檔後自動關窗。若等待時工作已結束，確認視窗會自動收起，保留結果或錯誤訊息。
 
 主工具新增「壓縮成 tar.gz」，可把同一個上層資料夾內的檔案與資料夾合併壓縮，支援進度、停止與輸出設定。完成前會重新讀取壓縮檔驗證內容；不覆寫來源或既有同名成品，失敗或停止不會把未完成檔案當成成功結果。
 
