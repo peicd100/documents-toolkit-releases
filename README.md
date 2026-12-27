@@ -2,13 +2,13 @@
 
 PEICD100 開發的 Windows 11 x64 文書、PDF、圖片與影音工具。
 
-## v1.14.0 正式版下載與安裝
+## v1.15.0 正式版下載與安裝
 
-**v1.14.0 支援跨螢幕拖曳截圖，放開後存成一張圖。可透過 App 內「檢查更新」升級。**
-到 [最新正式版](https://github.com/peicd100/documents-toolkit-releases/releases/latest) 或 [v1.14.0](https://github.com/peicd100/documents-toolkit-releases/releases/tag/v1.14.0) 手動下載。
+**v1.15.0 支援單擊影片畫面暫停或繼續播放。可透過 App 內「檢查更新」升級。**
+到 [最新正式版](https://github.com/peicd100/documents-toolkit-releases/releases/latest) 或 [v1.15.0](https://github.com/peicd100/documents-toolkit-releases/releases/tag/v1.15.0) 手動下載。
 
-- `DocumentsToolkit_Setup_v1.14.0.exe`：每使用者安裝版，會更新目前安裝。
-- `DocumentsToolkit_Windows11_x64_v1.14.0.zip`：完整解壓到另一個資料夾，啟動「文書處理工具.exe」，保留 `_internal` 資料夾。可攜版仍可能共用使用者偏好。
+- `DocumentsToolkit_Setup_v1.15.0.exe`：每使用者安裝版，會更新目前安裝。
+- `DocumentsToolkit_Windows11_x64_v1.15.0.zip`：完整解壓到另一個資料夾，啟動「文書處理工具.exe」，保留 `_internal` 資料夾。可攜版仍可能共用使用者偏好。
 - `SHA256SUMS.txt`：下載檔案的 SHA-256 校驗碼。
 
 截圖或長截圖遇到問題時，可右鍵點選系統匣圖示，選「開啟診斷紀錄資料夾」，再查看 `startup.log`。紀錄會區分 PNG 存檔和剪貼簿的結果，也會寫下重試是否成功。
@@ -102,10 +102,13 @@ v1.1.5 改善首次啟動與程式常駐時的開檔回應。直接開影音時�
 | ← / → | 往前／往後指定秒數，預設 5 秒，可自行調整 |
 | `<` 或 `,` | 影片上一幀，自動暫停 |
 | `>` 或 `.` | 影片下一幀，自動暫停 |
-| 空白鍵 | 播放／暫停 |
-| F11 / 雙擊畫面 | 全螢幕；Esc 返回 |
+| 左鍵單擊影片畫面 | 暫停或繼續播放，中央圖示顯示約 0.5 秒 |
+| 空白鍵 | 立即播放／暫停 |
+| F11 / 雙擊影片畫面 | 切換全螢幕，保留播放狀態。Esc 返回 |
 | Ctrl+O | 選取音檔或影片，每個檔案獨立開啟 |
 | Ctrl+S | 儲存當前幀為原始解析度 PNG |
+
+為了辨識雙擊，單擊會等候系統的雙擊判定時間。中央提示只顯示在播放器內，不會存入 PNG。
 
 音檔支援 MP3、WAV、M4A、AAC、FLAC，以及只有音訊的 MP4。依檔案實際內容自動切換，帶封面的音檔仍使用音訊模式。波形會在背景產生，產生期間可先播放；可點擊或拖曳波形定位。波形快取會檢查內容雜湊，長音檔採固定大小的波形資料。
 
